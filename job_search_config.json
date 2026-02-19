@@ -1,0 +1,23 @@
+{
+  "companies": [
+    "JPMorgan Chase",
+    "Goldman Sachs",
+    "Morgan Stanley",
+    "Bank of America",
+    "Citigroup",
+    "Wells Fargo",
+    "American Express",
+    "BlackRock",
+    "Capital One",
+    "Fidelity Investments"
+  ],
+  "position_titles": [
+    "Enterprise Architect",
+    "Solution Architect"
+  ],
+  "location": "United States",
+  "search_interval_minutes": 60,
+  "limit_per_query": 25,
+  "log_file_path": "logs/job_search_agent.log",
+  "linkedin_timeout_seconds": 20
+}
